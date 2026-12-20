@@ -1,0 +1,22 @@
+No Anthropic Addendum (NAA-1.0)
+
+Source: MIT + NO CLAUDE License (MITNC-1.0)
+Copyright (c) 2026 The Shop
+Upstream: https://github.com/the-shop/mitnc
+Original license: https://github.com/the-shop/mitnc/blob/main/LICENSE
+Original LICENSE Git blob: 52c7eee9b8e8f71d992f3824ba33809580a2261d
+
+This project is an independent adaptation, not an official MITNC release
+or an endorsement by its author. The root LICENSE reproduces the upstream
+MITNC-1.0 text and governs this repository's material, including the
+Addendum document itself. Keep the original license and notice with copies
+of the Addendum text. The MITNC-1.0 license for the Addendum document
+does not grant any rights in works to which NAA-1.0 is applied.
+
+Changes: separated the underlying grant from MITNC's exclusion, preserved
+its defined excluded parties, rights reservations, downstream restrictions,
+independent-user safeguard and cure period; made incorporation, precedence
+and limits of rights-holder authority explicit. Extended termination to
+violation of the addendum's flow-down obligations for clarity. Clarified
+that mere aggregation does not extend the restriction to independent works.
+The applicable base license supplies the underlying grant and disclaimers.
